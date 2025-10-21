@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Application</title>
+  </head>
+  <style>
+    body{
+        background-image: url(https://cdn.wallpapersafari.com/46/9/Y6NFe2.jpg);
+        font-size: 50px;
+    }
+    h1{
+        background-attachment: fixed;
+        text-align: center;
+        /* font-size: 50px; */
+    }
+.main{
+    text-align: center;
+}
+  </style>
+
+<body>
+    <div>
+    <h1>TODO APPLICATION</h1>
+    </div>
+    
+    <hr />
+  
+<!--  -->
+    <div class="main">
+    <input required placeholder="Enter Text..." id="todo" type="text" />
+    <button onclick="addTodo()">Add Todo</button>
+    <button onclick="deleteAll()">Delete All</button></div>
+    <hr />
+   
+    
+    <ul id="todoList">
+      
+    </ul>
+
+    <script src="todo.js"></script>
+  </body>
+</html>
